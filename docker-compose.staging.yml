@@ -1,0 +1,9 @@
+services:
+  app:
+    environment:
+      SECURE_COOKIES: "false"
+      TRUST_PROXY: "false"
+    ports:
+      - "127.0.0.1:${STAGING_PORT:-3100}:3000"
+  caddy:
+    profiles: ["public-proxy"]

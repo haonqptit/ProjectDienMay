@@ -1,0 +1,15 @@
+node_modules/
+.next/
+next-env.d.ts
+.tools/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+media/
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/url-map.json
+backups/
+artifacts/

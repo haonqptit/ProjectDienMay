@@ -1,0 +1,7 @@
+overrides:
+  sharp: 0.35.6
+  happy-dom: 21.0.4
+  dompurify: 3.5.0
+onlyBuiltDependencies:
+  - esbuild
+  - sharp

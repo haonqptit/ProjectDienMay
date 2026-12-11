@@ -1,0 +1,1586 @@
+[
+  {
+    "sourcePath": "/aqua.html",
+    "legacyPath": "/aqua",
+    "proposedPath": "/aqua",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Aqua",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/aqua@p=0.html",
+    "legacyPath": "/aqua?p=0",
+    "proposedPath": "/aqua?p=0",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Aqua",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/aqua@p=1.html",
+    "legacyPath": "/aqua?p=1",
+    "proposedPath": "/aqua?p=1",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Aqua",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/aqua@p=2.html",
+    "legacyPath": "/aqua?p=2",
+    "proposedPath": "/aqua?p=2",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Aqua",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/aqua@p=3.html",
+    "legacyPath": "/aqua?p=3",
+    "proposedPath": "/aqua?p=3",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Aqua",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/ariston.html",
+    "legacyPath": "/ariston",
+    "proposedPath": "/ariston",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Ariston",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/bep-ga-am-rinnai-rvb-220gbg.html",
+    "legacyPath": "/bep-ga-am-rinnai-rvb-220gbg",
+    "proposedPath": "/bep-ga-am-rinnai-rvb-220gbg",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp ga âm Rinnai RVB-220G(BG)",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7pej.html",
+    "legacyPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7pej",
+    "proposedPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7pej",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp Ga Nhập Khẩu Cao Cấp Paloma PA-7PEJ",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7psj.html",
+    "legacyPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7psj",
+    "proposedPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-7psj",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp Ga Nhập Khẩu Cao Cấp Paloma PA-7PSJ",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72eg.html",
+    "legacyPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72eg",
+    "proposedPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72eg",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp Ga Nhập Khẩu Cao Cấp Paloma PA-V72EG",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72er.html",
+    "legacyPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72er",
+    "proposedPath": "/bep-ga-nhap-khau-cao-cap-paloma-pa-v72er",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp Ga Nhập Khẩu Cao Cấp Paloma PA-V72ER",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-gas-am-rinnai-rb-2vcgn.html",
+    "legacyPath": "/bep-gas-am-rinnai-rb-2vcgn",
+    "proposedPath": "/bep-gas-am-rinnai-rb-2vcgn",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp gas âm Rinnai RB-2VCGN",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-gas-am-rinnai-rvb-2schisb.html",
+    "legacyPath": "/bep-gas-am-rinnai-rvb-2schisb",
+    "proposedPath": "/bep-gas-am-rinnai-rvb-2schisb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp Gas Âm Rinnai RVB-2SCHi(SB)",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/bep-gas.html",
+    "legacyPath": "/bep-gas",
+    "proposedPath": "/bep-gas",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Bếp gas",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/bep-tu-don-sato-bt042k.html",
+    "legacyPath": "/bep-tu-don-sato-bt042k",
+    "proposedPath": "/bep-tu-don-sato-bt042k",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp từ đơn Sato BT042.K",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/bep-tu-don-sato-bt044k.html",
+    "legacyPath": "/bep-tu-don-sato-bt044k",
+    "proposedPath": "/bep-tu-don-sato-bt044k",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp từ đơn Sato BT044.K",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/bep-tu-don-sato-bt062.html",
+    "legacyPath": "/bep-tu-don-sato-bt062",
+    "proposedPath": "/bep-tu-don-sato-bt062",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp từ đơn Sato BT062",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/bep-tu-don-sato-bt081bn.html",
+    "legacyPath": "/bep-tu-don-sato-bt081bn",
+    "proposedPath": "/bep-tu-don-sato-bt081bn",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bếp từ đơn Sato BT081BN",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/bep-tu.html",
+    "legacyPath": "/bep-tu",
+    "proposedPath": "/bep-tu",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Bếp từ",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/binh-nong-lanh-gian-tiep-rossi-blanc-ngang-30l.html",
+    "legacyPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-ngang-30l",
+    "proposedPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-ngang-30l",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bình nóng lạnh gián tiếp Rossi Blanc Ngang – 30L",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-15l.html",
+    "legacyPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-15l",
+    "proposedPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-15l",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bình nóng lạnh gián tiếp Rossi Blanc Vuông – 15L",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-30l.html",
+    "legacyPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-30l",
+    "proposedPath": "/binh-nong-lanh-gian-tiep-rossi-blanc-vuong-30l",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bình nóng lạnh gián tiếp Rossi Blanc Vuông – 30L",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/binh-nuoc-nong-rossi-arte-20sl.html",
+    "legacyPath": "/binh-nuoc-nong-rossi-arte-20sl",
+    "proposedPath": "/binh-nuoc-nong-rossi-arte-20sl",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Bình nước nóng Rossi Arte – 20SL",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/binh-nuoc-nong.html",
+    "legacyPath": "/binh-nuoc-nong",
+    "proposedPath": "/binh-nuoc-nong",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Bình nước nóng",
+    "listingSize": 8
+  },
+  {
+    "sourcePath": "/bmb.html",
+    "legacyPath": "/bmb",
+    "proposedPath": "/bmb",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "BMB",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/bong-suoi.html",
+    "legacyPath": "/bong-suoi",
+    "proposedPath": "/bong-suoi",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Bóng sưởi",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/cach-lua-chon-dung-tich-tu-lanh-phu-hop-voi-so-nguoi-trong-gia-dinh.html",
+    "legacyPath": "/cach-lua-chon-dung-tich-tu-lanh-phu-hop-voi-so-nguoi-trong-gia-dinh",
+    "proposedPath": "/cach-lua-chon-dung-tich-tu-lanh-phu-hop-voi-so-nguoi-trong-gia-dinh",
+    "evidence": "og:url",
+    "template": "post",
+    "title": "Cách lựa chọn dung tích tủ lạnh phù hợp với số người trong gia đình",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/chinh-sach-bao-hanh.html",
+    "legacyPath": "/chinh-sach-bao-hanh",
+    "proposedPath": "/chinh-sach-bao-hanh",
+    "evidence": "og:url",
+    "template": "policy",
+    "title": "CHÍNH SÁCH BẢO HÀNH",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/chinh-sach-tra-gop.html",
+    "legacyPath": "/chinh-sach-tra-gop",
+    "proposedPath": "/chinh-sach-tra-gop",
+    "evidence": "og:url",
+    "template": "policy",
+    "title": "CHÍNH SÁCH TRẢ GÓP",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/chinh-sach.html",
+    "legacyPath": "/chinh-sach",
+    "proposedPath": "/chinh-sach",
+    "evidence": "og:url",
+    "template": "policy",
+    "title": "Chính sách",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/chinh.html",
+    "legacyPath": "/chinh",
+    "proposedPath": "/chinh",
+    "evidence": "og:url",
+    "template": "policy",
+    "title": "CHÍNH SÁCH ĐỔI TRẢ",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/cua-hang-dien-may-gia-re-tai-thuy-nguyen.html",
+    "legacyPath": "/cua-hang-dien-may-gia-re-tai-thuy-nguyen",
+    "proposedPath": "/cua-hang-dien-may-gia-re-tai-thuy-nguyen",
+    "evidence": "og:url",
+    "template": "post",
+    "title": "Cửa hàng điện máy giá rẻ tại Thủy Nguyên",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/daikin.html",
+    "legacyPath": "/daikin",
+    "proposedPath": "/daikin",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Daikin",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/dien-may-uy-tin-tai-thuy-nguyen.html",
+    "legacyPath": "/dien-may-uy-tin-tai-thuy-nguyen",
+    "proposedPath": "/dien-may-uy-tin-tai-thuy-nguyen",
+    "evidence": "og:url",
+    "template": "post",
+    "title": "Điện máy uy tín tại Thủy Nguyên",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/dieu-hoa.html",
+    "legacyPath": "/dieu-hoa",
+    "proposedPath": "/dieu-hoa",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Điều hòa",
+    "listingSize": 8
+  },
+  {
+    "sourcePath": "/flash-sale.html",
+    "legacyPath": "/flash-sale",
+    "proposedPath": "/flash-sale",
+    "evidence": "og:url",
+    "template": "promotion",
+    "title": "Flash sale",
+    "listingSize": 109
+  },
+  {
+    "sourcePath": "/hatari.html",
+    "legacyPath": "/hatari",
+    "proposedPath": "/hatari",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Hatari",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/hut-mui.html",
+    "legacyPath": "/hut-mui",
+    "proposedPath": "/hut-mui",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Hút mùi",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/index.html",
+    "legacyPath": "/",
+    "proposedPath": "/",
+    "evidence": "og:url",
+    "template": "home",
+    "title": "ĐIỆN MÁY HUY HOÀNG | TRUNG TÂM ĐIỆN MÁY TẠI HẢI PHÒNG",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/jba.html",
+    "legacyPath": "/jba",
+    "proposedPath": "/jba",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "JBA",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/lien-he.html",
+    "legacyPath": "/lien-he",
+    "proposedPath": "/lien-he",
+    "evidence": "og:url",
+    "template": "contact",
+    "title": "Liên hệ",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/lioa.html",
+    "legacyPath": "/lioa",
+    "proposedPath": "/lioa",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "LiOA",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/lo-vi-song-sharp-r-205vns-20-lit.html",
+    "legacyPath": "/lo-vi-song-sharp-r-205vns-20-lit",
+    "proposedPath": "/lo-vi-song-sharp-r-205vns-20-lit",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Lò vi sóng Sharp R-205VN(S) 20 lít",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/lo-vi-song-toshiba-er-sm20w1vn-20-lit.html",
+    "legacyPath": "/lo-vi-song-toshiba-er-sm20w1vn-20-lit",
+    "proposedPath": "/lo-vi-song-toshiba-er-sm20w1vn-20-lit",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Lò vi sóng Toshiba ER-SM20(W1)VN 20 lít",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/lo-vi-song-toshiba-mwp-mm20pbk-20-lit.html",
+    "legacyPath": "/lo-vi-song-toshiba-mwp-mm20pbk-20-lit",
+    "proposedPath": "/lo-vi-song-toshiba-mwp-mm20pbk-20-lit",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Lò vi sóng Toshiba MWP-MM20P(BK) 20 lít",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/lo-vi-song.html",
+    "legacyPath": "/lo-vi-song",
+    "proposedPath": "/lo-vi-song",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Lò vi sóng",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/loa-bmb-csj-08-se-bass-20cm.html",
+    "legacyPath": "/loa-bmb-csj-08-se-bass-20cm",
+    "proposedPath": "/loa-bmb-csj-08-se-bass-20cm",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa BMB CSJ-08 SE (Bass 20cm)",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-karaoke-bmb-csd-2000se-bass-30cm.html",
+    "legacyPath": "/loa-karaoke-bmb-csd-2000se-bass-30cm",
+    "proposedPath": "/loa-karaoke-bmb-csd-2000se-bass-30cm",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa karaoke BMB CSD 2000SE (bass 30cm)",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-karaoke-bmb-csp-612se.html",
+    "legacyPath": "/loa-karaoke-bmb-csp-612se",
+    "proposedPath": "/loa-karaoke-bmb-csp-612se",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa karaoke BMB CSP 612SE",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-keo-jba-505c.html",
+    "legacyPath": "/loa-keo-jba-505c",
+    "proposedPath": "/loa-keo-jba-505c",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa kéo JBA 505C",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-keo-jba-506.html",
+    "legacyPath": "/loa-keo-jba-506",
+    "proposedPath": "/loa-keo-jba-506",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa kéo JBA 506",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-keo-jba-j505-phien-ban-2019.html",
+    "legacyPath": "/loa-keo-jba-j505-phien-ban-2019",
+    "proposedPath": "/loa-keo-jba-j505-phien-ban-2019",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Loa kéo JBA J505 – Phiên bản 2019",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/loa-keo.html",
+    "legacyPath": "/loa-keo",
+    "proposedPath": "/loa-keo",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Loa kéo",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/makano.html",
+    "legacyPath": "/makano",
+    "proposedPath": "/makano",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Makano",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-bien-doi-nuoc-ro-thanh-nuoc-ion-kiem-tuoi-makano.html",
+    "legacyPath": "/may-bien-doi-nuoc-ro-thanh-nuoc-ion-kiem-tuoi-makano",
+    "proposedPath": "/may-bien-doi-nuoc-ro-thanh-nuoc-ion-kiem-tuoi-makano",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy biến đổi nước RO thành nước ion kiềm tươi Makano MN068",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-giat-aqua-10-kg-aqw-f100gtbk.html",
+    "legacyPath": "/may-giat-aqua-10-kg-aqw-f100gtbk",
+    "proposedPath": "/may-giat-aqua-10-kg-aqw-f100gtbk",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua 10 KG AQW-F100GT.BK",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-12-kg-aqw-fr120ht-bk.html",
+    "legacyPath": "/may-giat-aqua-12-kg-aqw-fr120ht-bk",
+    "proposedPath": "/may-giat-aqua-12-kg-aqw-fr120ht-bk",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua 12 kg AQW-FR120HT BK",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-72-kg-awm72-316ks.html",
+    "legacyPath": "/may-giat-aqua-72-kg-awm72-316ks",
+    "proposedPath": "/may-giat-aqua-72-kg-awm72-316ks",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua 7.2 kg AWM72-316K(S)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-8-kg-awm8-316kb.html",
+    "legacyPath": "/may-giat-aqua-8-kg-awm8-316kb",
+    "proposedPath": "/may-giat-aqua-8-kg-awm8-316kb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua 8 kg AWM8-316K(B)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-9-kg-awm9-316kb.html",
+    "legacyPath": "/may-giat-aqua-9-kg-awm9-316kb",
+    "proposedPath": "/may-giat-aqua-9-kg-awm9-316kb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua 9 kg AWM9-316K(B)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-inverter-10-kg-aqw-dr100jt-bk.html",
+    "legacyPath": "/may-giat-aqua-inverter-10-kg-aqw-dr100jt-bk",
+    "proposedPath": "/may-giat-aqua-inverter-10-kg-aqw-dr100jt-bk",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua Inverter 10 kg AQW-DR100JT BK",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-inverter-10-kg-aw10-b4959u1kb.html",
+    "legacyPath": "/may-giat-aqua-inverter-10-kg-aw10-b4959u1kb",
+    "proposedPath": "/may-giat-aqua-inverter-10-kg-aw10-b4959u1kb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua Inverter 10 kg AW10-B4959U1K(B)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-inverter-105-kg-aqw-dr105jt-bk.html",
+    "legacyPath": "/may-giat-aqua-inverter-105-kg-aqw-dr105jt-bk",
+    "proposedPath": "/may-giat-aqua-inverter-105-kg-aqw-dr105jt-bk",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua Inverter 10.5 kg AQW-DR105JT BK",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat-aqua-inverter-85-kg-aqd-a852j-bk.html",
+    "legacyPath": "/may-giat-aqua-inverter-85-kg-aqd-a852j-bk",
+    "proposedPath": "/may-giat-aqua-inverter-85-kg-aqd-a852j-bk",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy giặt Aqua Inverter 8.5 kg AQD-A852J BK",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-giat.html",
+    "legacyPath": "/may-giat",
+    "proposedPath": "/may-giat",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Máy giặt",
+    "listingSize": 11
+  },
+  {
+    "sourcePath": "/may-hut-am-12l-kosmen-km-12n.html",
+    "legacyPath": "/may-hut-am-12l-kosmen-km-12n",
+    "proposedPath": "/may-hut-am-12l-kosmen-km-12n",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy hút ẩm 12L Kosmen KM-12N",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-hut-am-gia-dinh-20l-kosmen-km-20n.html",
+    "legacyPath": "/may-hut-am-gia-dinh-20l-kosmen-km-20n",
+    "proposedPath": "/may-hut-am-gia-dinh-20l-kosmen-km-20n",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy Hút Ẩm Gia Đình 20L Kosmen KM-20N",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-hut-am-va-loc-khong-khi-kosmen-km-30n.html",
+    "legacyPath": "/may-hut-am-va-loc-khong-khi-kosmen-km-30n",
+    "proposedPath": "/may-hut-am-va-loc-khong-khi-kosmen-km-30n",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy Hút Ẩm Và Lọc Không Khí Kosmen KM-30N",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-hut-am-va-loc-khong-khi.html",
+    "legacyPath": "/may-hut-am-va-loc-khong-khi",
+    "proposedPath": "/may-hut-am-va-loc-khong-khi",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Máy hút ẩm và lọc không khí",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/may-hut-mui-kinh-cong-sato-hm017t1.html",
+    "legacyPath": "/may-hut-mui-kinh-cong-sato-hm017t1",
+    "proposedPath": "/may-hut-mui-kinh-cong-sato-hm017t1",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy hút mùi kính cong Sato HM017.T1",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/may-hut-mui-kinh-phang-sato-hm037b1.html",
+    "legacyPath": "/may-hut-mui-kinh-phang-sato-hm037b1",
+    "proposedPath": "/may-hut-mui-kinh-phang-sato-hm037b1",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy hút mùi kính phẳng Sato HM037.B1",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/may-hut-mui-kinh-phang-sato-hm047b.html",
+    "legacyPath": "/may-hut-mui-kinh-phang-sato-hm047b",
+    "proposedPath": "/may-hut-mui-kinh-phang-sato-hm047b",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy hút mùi kính phẳng Sato HM047.B",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/may-hut-mui-kinh-phang-sato-hm047c.html",
+    "legacyPath": "/may-hut-mui-kinh-phang-sato-hm047c",
+    "proposedPath": "/may-hut-mui-kinh-phang-sato-hm047c",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy hút mùi kính phẳng Sato HM047.C",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/may-lanh-2-chieu-daikin-inverter-1-hp-athf25xvmv.html",
+    "legacyPath": "/may-lanh-2-chieu-daikin-inverter-1-hp-athf25xvmv",
+    "proposedPath": "/may-lanh-2-chieu-daikin-inverter-1-hp-athf25xvmv",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh 2 chiều Daikin Inverter 1 HP ATHF25XVMV",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-am-tran-panasonic-4-hp-s-3448pu3hu-34pr1h5.html",
+    "legacyPath": "/may-lanh-am-tran-panasonic-4-hp-s-3448pu3hu-34pr1h5",
+    "proposedPath": "/may-lanh-am-tran-panasonic-4-hp-s-3448pu3hu-34pr1h5",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh âm trần Panasonic 4 HP S-3448PU3H/U-34PR1H5",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-am-tran-panasonic-5-hp-s-50pu1h5bu-50pn1h8-3-pha.html",
+    "legacyPath": "/may-lanh-am-tran-panasonic-5-hp-s-50pu1h5bu-50pn1h8-3-pha",
+    "proposedPath": "/may-lanh-am-tran-panasonic-5-hp-s-50pu1h5bu-50pn1h8-3-pha",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh âm trần Panasonic 5 HP S-50PU1H5B/U-50PN1H8 (3 Pha)",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-daikin-inverter-1-hp-atkf25yvmv.html",
+    "legacyPath": "/may-lanh-daikin-inverter-1-hp-atkf25yvmv",
+    "proposedPath": "/may-lanh-daikin-inverter-1-hp-atkf25yvmv",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh Daikin Inverter 1 HP ATKF25YVMV",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-daikin-inverter-15-hp-ftky35wmvmv.html",
+    "legacyPath": "/may-lanh-daikin-inverter-15-hp-ftky35wmvmv",
+    "proposedPath": "/may-lanh-daikin-inverter-15-hp-ftky35wmvmv",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh Daikin Inverter 1.5 HP FTKY35WMVMV",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-daikin-inverter-25-hp-ftky60wvmv.html",
+    "legacyPath": "/may-lanh-daikin-inverter-25-hp-ftky60wvmv",
+    "proposedPath": "/may-lanh-daikin-inverter-25-hp-ftky60wvmv",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh Daikin Inverter 2.5 HP FTKY60WVMV",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-panasonic-inverter-20hp-cucs-u18zkh-8.html",
+    "legacyPath": "/may-lanh-panasonic-inverter-20hp-cucs-u18zkh-8",
+    "proposedPath": "/may-lanh-panasonic-inverter-20hp-cucs-u18zkh-8",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "MÁY LẠNH PANASONIC INVERTER 2.0HP CU/CS-U18ZKH-8",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-lanh-panasonic-inverter-25-hp-cucs-ru24akh-8.html",
+    "legacyPath": "/may-lanh-panasonic-inverter-25-hp-cucs-ru24akh-8",
+    "proposedPath": "/may-lanh-panasonic-inverter-25-hp-cucs-ru24akh-8",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lạnh Panasonic Inverter 2.5 HP CU/CS-RU24AKH-8",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-loc-khong-khi-kosmen-km-a65-68w.html",
+    "legacyPath": "/may-loc-khong-khi-kosmen-km-a65-68w",
+    "proposedPath": "/may-loc-khong-khi-kosmen-km-a65-68w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc không khí Kosmen KM-A65 68W",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-loc-khong-khi-kosmen-km-a99-145w.html",
+    "legacyPath": "/may-loc-khong-khi-kosmen-km-a99-145w",
+    "proposedPath": "/may-loc-khong-khi-kosmen-km-a99-145w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc không khí Kosmen KM-A99 145W",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-loc-khong-khi-thong-minh-ket-noi-wifi-fujie-ap300.html",
+    "legacyPath": "/may-loc-khong-khi-thong-minh-ket-noi-wifi-fujie-ap300",
+    "proposedPath": "/may-loc-khong-khi-thong-minh-ket-noi-wifi-fujie-ap300",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc không khí thông minh kết nối Wifi FujiE AP300",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-mn169.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-mn169",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-mn169",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi 3D Makano MN169",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-lanh-mn369.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-lanh-mn369",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-lanh-mn369",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi 3D Makano nóng nguội lạnh MN369",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-mn269.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-mn269",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-3d-makano-nong-nguoi-mn269",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi 3D Makano nóng nguội MN269",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-de-ban-makano-mn868.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-de-ban-makano-mn868",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-de-ban-makano-mn868",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi để bàn Makano MN868",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-de-gam-makano-mn468.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-de-gam-makano-mn468",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-de-gam-makano-mn468",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi để gầm Makano MN468",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-makano.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-makano",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-makano",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi Makano MN104",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-lanh-makano-mn304.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-lanh-makano-mn304",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-lanh-makano-mn304",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi nóng nguội lạnh Makano MN304",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-makano-mn204.html",
+    "legacyPath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-makano-mn204",
+    "proposedPath": "/may-loc-nuoc-ion-kiem-tuoi-nong-nguoi-makano-mn204",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước ion kiềm tươi nóng nguội Makano MN204",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-makano-h-hero-2d-mn101.html",
+    "legacyPath": "/may-loc-nuoc-makano-h-hero-2d-mn101",
+    "proposedPath": "/may-loc-nuoc-makano-h-hero-2d-mn101",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước Makano H-Hero 2D MN101",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-pro-sato-pro5309hd-9-cap-loc.html",
+    "legacyPath": "/may-loc-nuoc-pro-sato-pro5309hd-9-cap-loc",
+    "proposedPath": "/may-loc-nuoc-pro-sato-pro5309hd-9-cap-loc",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước Pro Sato PRo5309HD 9 cấp lọc",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-sato-de-gam-ro09-kt949-h-9-cap-loc.html",
+    "legacyPath": "/may-loc-nuoc-sato-de-gam-ro09-kt949-h-9-cap-loc",
+    "proposedPath": "/may-loc-nuoc-sato-de-gam-ro09-kt949-h-9-cap-loc",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước Sato để gầm RO09 KT949 (H) 9 cấp lọc",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-sato-hydrogen-pro-pro5309th-9-cap-loc.html",
+    "legacyPath": "/may-loc-nuoc-sato-hydrogen-pro-pro5309th-9-cap-loc",
+    "proposedPath": "/may-loc-nuoc-sato-hydrogen-pro-pro5309th-9-cap-loc",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước Sato Hydrogen PRO PRo5309TH 9 cấp lọc",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc-sato-reno-rno7409d-9-cap-loc.html",
+    "legacyPath": "/may-loc-nuoc-sato-reno-rno7409d-9-cap-loc",
+    "proposedPath": "/may-loc-nuoc-sato-reno-rno7409d-9-cap-loc",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy lọc nước Sato Reno RNo7409D 9 cấp lọc",
+    "listingSize": 13
+  },
+  {
+    "sourcePath": "/may-loc-nuoc.html",
+    "legacyPath": "/may-loc-nuoc",
+    "proposedPath": "/may-loc-nuoc",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Máy lọc nước",
+    "listingSize": 14
+  },
+  {
+    "sourcePath": "/may-nuoc-nong-gian-tiep-ariston-15-lit-2500w-an2-15-rs-25-fe.html",
+    "legacyPath": "/may-nuoc-nong-gian-tiep-ariston-15-lit-2500w-an2-15-rs-25-fe",
+    "proposedPath": "/may-nuoc-nong-gian-tiep-ariston-15-lit-2500w-an2-15-rs-25-fe",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy nước nóng gián tiếp Ariston 15 lít 2500W AN2 15 RS 2.5 FE",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-an2-30-rs-25-fe.html",
+    "legacyPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-an2-30-rs-25-fe",
+    "proposedPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-an2-30-rs-25-fe",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy nước nóng gián tiếp Ariston 30 lít 2500W AN2 30 RS 2.5 FE",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-slim3-30-r-mt.html",
+    "legacyPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-slim3-30-r-mt",
+    "proposedPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-2500w-slim3-30-r-mt",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy nước nóng gián tiếp Ariston 30 lít 2500W SLIM3 30 R MT",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-an2-30-lux-d-ag.html",
+    "legacyPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-an2-30-lux-d-ag",
+    "proposedPath": "/may-nuoc-nong-gian-tiep-ariston-30-lit-an2-30-lux-d-ag",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy nước nóng gián tiếp Ariston 30 lít AN2 30 LUX-D AG+",
+    "listingSize": 7
+  },
+  {
+    "sourcePath": "/may-say-bat-elmich-dde-3907.html",
+    "legacyPath": "/may-say-bat-elmich-dde-3907",
+    "proposedPath": "/may-say-bat-elmich-dde-3907",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy sấy bát Elmich DDE-3907",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/may-say-bat-smartcook-dds-3905.html",
+    "legacyPath": "/may-say-bat-smartcook-dds-3905",
+    "proposedPath": "/may-say-bat-smartcook-dds-3905",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy sấy bát Smartcook DDS-3905",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/may-say-bat-smartcook-dds-3906.html",
+    "legacyPath": "/may-say-bat-smartcook-dds-3906",
+    "proposedPath": "/may-say-bat-smartcook-dds-3906",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy sấy bát Smartcook DDS-3906",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/may-say-bat.html",
+    "legacyPath": "/may-say-bat",
+    "proposedPath": "/may-say-bat",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Máy sấy bát",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/may-say-thong-hoi-aqua-7-kg-aqh-v700fw.html",
+    "legacyPath": "/may-say-thong-hoi-aqua-7-kg-aqh-v700fw",
+    "proposedPath": "/may-say-thong-hoi-aqua-7-kg-aqh-v700fw",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy sấy thông hơi Aqua 7 kg AQH-V700FW",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-say-thong-hoi-aqua-8-kg-aqh-v800h-ss.html",
+    "legacyPath": "/may-say-thong-hoi-aqua-8-kg-aqh-v800h-ss",
+    "proposedPath": "/may-say-thong-hoi-aqua-8-kg-aqh-v800h-ss",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Máy sấy thông hơi Aqua 8 kg AQH-V800H SS",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/may-suoi-gom.html",
+    "legacyPath": "/may-suoi-gom",
+    "proposedPath": "/may-suoi-gom",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Máy sưởi gốm",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/mua-tu-lanh-tai-thuy-nguyen-can-chu-y-nhung-tieu-chi-nao.html",
+    "legacyPath": "/mua-tu-lanh-tai-thuy-nguyen-can-chu-y-nhung-tieu-chi-nao",
+    "proposedPath": "/mua-tu-lanh-tai-thuy-nguyen-can-chu-y-nhung-tieu-chi-nao",
+    "evidence": "og:url",
+    "template": "post",
+    "title": "Mua tủ lạnh tại Thủy Nguyên cần chú ý những tiêu chí nào?",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/noi-com-dien-long-nieu-sato-12q011n.html",
+    "legacyPath": "/noi-com-dien-long-nieu-sato-12q011n",
+    "proposedPath": "/noi-com-dien-long-nieu-sato-12q011n",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Nồi cơm điện lòng niêu Sato 12Q011.N",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/noi-com-dien-long-nieu-sato-18q015n-18l.html",
+    "legacyPath": "/noi-com-dien-long-nieu-sato-18q015n-18l",
+    "proposedPath": "/noi-com-dien-long-nieu-sato-18q015n-18l",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Nồi cơm điện lòng niêu Sato 18Q015.N 1.8L",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/noi-com-dien-sato-12a022-g.html",
+    "legacyPath": "/noi-com-dien-sato-12a022-g",
+    "proposedPath": "/noi-com-dien-sato-12a022-g",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Nồi cơm điện Sato 12A022 (G)",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/noi-com-dien-sato-18b056-a.html",
+    "legacyPath": "/noi-com-dien-sato-18b056-a",
+    "proposedPath": "/noi-com-dien-sato-18b056-a",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Nồi cơm điện Sato 18B056 (A)",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/noi-com-dien.html",
+    "legacyPath": "/noi-com-dien",
+    "proposedPath": "/noi-com-dien",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Nồi cơm điện",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/on-ap-cach-ly-standa-10kva-dien-ap-vao-150v250v-dien-ap-ra-100v220v.html",
+    "legacyPath": "/on-ap-cach-ly-standa-10kva-dien-ap-vao-150v250v-dien-ap-ra-100v220v",
+    "proposedPath": "/on-ap-cach-ly-standa-10kva-dien-ap-vao-150v250v-dien-ap-ra-100v220v",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp cách ly Standa 10KVA điện áp vào 150V/250V điện áp ra 100V/220V",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap-lioa-10kva-dri-10000ii-90v-250v-1-pha.html",
+    "legacyPath": "/on-ap-lioa-10kva-dri-10000ii-90v-250v-1-pha",
+    "proposedPath": "/on-ap-lioa-10kva-dri-10000ii-90v-250v-1-pha",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp LiOA 10KVA DRI-10000II (90V-250v) 1 Pha",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap-lioa-10kva-drii-10000ii-50v-250v-1-pha.html",
+    "legacyPath": "/on-ap-lioa-10kva-drii-10000ii-50v-250v-1-pha",
+    "proposedPath": "/on-ap-lioa-10kva-drii-10000ii-50v-250v-1-pha",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp LiOA 10KVA DRII-10000II (50V-250v) 1 Pha",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap-lioa-10kva-sh-10000ii-150v-250v-1-pha.html",
+    "legacyPath": "/on-ap-lioa-10kva-sh-10000ii-150v-250v-1-pha",
+    "proposedPath": "/on-ap-lioa-10kva-sh-10000ii-150v-250v-1-pha",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp LiOA 10KVA SH-10000II (150V-250v) 1 Pha",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap-standa-10kva-dai-150v-2-o-cam.html",
+    "legacyPath": "/on-ap-standa-10kva-dai-150v-2-o-cam",
+    "proposedPath": "/on-ap-standa-10kva-dai-150v-2-o-cam",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp Standa 10KVA dải 150V 2 ổ cắm",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap-standa-10kva-dien-ap-50v-250v-day-dong-100.html",
+    "legacyPath": "/on-ap-standa-10kva-dien-ap-50v-250v-day-dong-100",
+    "proposedPath": "/on-ap-standa-10kva-dien-ap-50v-250v-day-dong-100",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Ổn áp Standa 10KVA điện áp 50V – 250V dây đồng 100%",
+    "listingSize": 5
+  },
+  {
+    "sourcePath": "/on-ap.html",
+    "legacyPath": "/on-ap",
+    "proposedPath": "/on-ap",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Ổn áp",
+    "listingSize": 6
+  },
+  {
+    "sourcePath": "/panasonic.html",
+    "legacyPath": "/panasonic",
+    "proposedPath": "/panasonic",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Panasonic",
+    "listingSize": 8
+  },
+  {
+    "sourcePath": "/panoma.html",
+    "legacyPath": "/panoma",
+    "proposedPath": "/panoma",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Panoma",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/phong-lan.html",
+    "legacyPath": "/phong-lan",
+    "proposedPath": "/phong-lan",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Phong Lan",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/quat-ban-phong-lan-b300m1-30w-3-toc-do-ghi-dam.html",
+    "legacyPath": "/quat-ban-phong-lan-b300m1-30w-3-toc-do-ghi-dam",
+    "proposedPath": "/quat-ban-phong-lan-b300m1-30w-3-toc-do-ghi-dam",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt bàn Phong Lan B300M1, 30W, 3 tốc độ, ghi đậm",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-cay-co-khien-phong-lan-d400ms-k4-65w-3-toc-do-gio-do-dun.html",
+    "legacyPath": "/quat-cay-co-khien-phong-lan-d400ms-k4-65w-3-toc-do-gio-do-dun",
+    "proposedPath": "/quat-cay-co-khien-phong-lan-d400ms-k4-65w-3-toc-do-gio-do-dun",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt cây có khiển Phong Lan D400MS-K4, 65W, 3 tốc độ gió, đỏ đun",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-cay-cong-nghiep-phong-lan-5-canh-d450-5c-65w.html",
+    "legacyPath": "/quat-cay-cong-nghiep-phong-lan-5-canh-d450-5c-65w",
+    "proposedPath": "/quat-cay-cong-nghiep-phong-lan-5-canh-d450-5c-65w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt cây công nghiệp Phong Lan 5 cánh D450-5C - 65W",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-cay-panasonic-f409k-be-mau-be-co-dieu-khien-tu-xa.html",
+    "legacyPath": "/quat-cay-panasonic-f409k-be-mau-be-co-dieu-khien-tu-xa",
+    "proposedPath": "/quat-cay-panasonic-f409k-be-mau-be-co-dieu-khien-tu-xa",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt cây Panasonic F409K-BE màu be, có điều khiển từ xa",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-dao-tran-phong-lan-dt400dk-co-dieu-khien.html",
+    "legacyPath": "/quat-dao-tran-phong-lan-dt400dk-co-dieu-khien",
+    "proposedPath": "/quat-dao-tran-phong-lan-dt400dk-co-dieu-khien",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt đảo trần Phong Lan DT400DK, có điều khiển",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-dung-cong-nghiep-hatari-ip20m1-145w.html",
+    "legacyPath": "/quat-dung-cong-nghiep-hatari-ip20m1-145w",
+    "proposedPath": "/quat-dung-cong-nghiep-hatari-ip20m1-145w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt đứng công nghiệp hatari IP20M1 - 145W",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-dung-hatari-p16r1-co-dieu-khien.html",
+    "legacyPath": "/quat-dung-hatari-p16r1-co-dieu-khien",
+    "proposedPath": "/quat-dung-hatari-p16r1-co-dieu-khien",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt đứng Hatari P16R1 - Có điều khiển",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-thai-lan-treo-tuong-hatari-w16r1-50w-remote.html",
+    "legacyPath": "/quat-thai-lan-treo-tuong-hatari-w16r1-50w-remote",
+    "proposedPath": "/quat-thai-lan-treo-tuong-hatari-w16r1-50w-remote",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt Thái Lan treo tường Hatari W16R1 50W - Remote",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-tran-panasonic-3-canh-f-48czl-55w.html",
+    "legacyPath": "/quat-tran-panasonic-3-canh-f-48czl-55w",
+    "proposedPath": "/quat-tran-panasonic-3-canh-f-48czl-55w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt trần Panasonic 3 cánh F-48CZL 55W",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-tran-panasonic-4-canh-f-56mzg-s-59w.html",
+    "legacyPath": "/quat-tran-panasonic-4-canh-f-56mzg-s-59w",
+    "proposedPath": "/quat-tran-panasonic-4-canh-f-56mzg-s-59w",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt trần Panasonic 4 cánh F-56MZG-S 59W",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat-treo-tuong-panasonic-f-409m-g-mau-xam-trang.html",
+    "legacyPath": "/quat-treo-tuong-panasonic-f-409m-g-mau-xam-trang",
+    "proposedPath": "/quat-treo-tuong-panasonic-f-409m-g-mau-xam-trang",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Quạt treo tường Panasonic F-409M-G - Màu xám trắng",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/quat.html",
+    "legacyPath": "/quat",
+    "proposedPath": "/quat",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Quạt",
+    "listingSize": 11
+  },
+  {
+    "sourcePath": "/rinnai.html",
+    "legacyPath": "/rinnai",
+    "proposedPath": "/rinnai",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Rinnai",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/rossi.html",
+    "legacyPath": "/rossi",
+    "proposedPath": "/rossi",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Rossi",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/san-pham.html",
+    "legacyPath": "/san-pham",
+    "proposedPath": "/san-pham",
+    "evidence": "og:url",
+    "template": "catalog",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=0.html",
+    "legacyPath": "/san-pham?p=0",
+    "proposedPath": "/san-pham?p=0",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=1.html",
+    "legacyPath": "/san-pham?p=1",
+    "proposedPath": "/san-pham?p=1",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=2.html",
+    "legacyPath": "/san-pham?p=2",
+    "proposedPath": "/san-pham?p=2",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=3.html",
+    "legacyPath": "/san-pham?p=3",
+    "proposedPath": "/san-pham?p=3",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=4.html",
+    "legacyPath": "/san-pham?p=4",
+    "proposedPath": "/san-pham?p=4",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=5.html",
+    "legacyPath": "/san-pham?p=5",
+    "proposedPath": "/san-pham?p=5",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=6.html",
+    "legacyPath": "/san-pham?p=6",
+    "proposedPath": "/san-pham?p=6",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=7.html",
+    "legacyPath": "/san-pham?p=7",
+    "proposedPath": "/san-pham?p=7",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/san-pham@p=8.html",
+    "legacyPath": "/san-pham?p=8",
+    "proposedPath": "/san-pham?p=8",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 4
+  },
+  {
+    "sourcePath": "/san-pham@p=9.html",
+    "legacyPath": "/san-pham?p=9",
+    "proposedPath": "/san-pham?p=9",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sản phẩm",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/sato.html",
+    "legacyPath": "/sato",
+    "proposedPath": "/sato",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Sato",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/sato@p=0.html",
+    "legacyPath": "/sato?p=0",
+    "proposedPath": "/sato?p=0",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sato",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/sato@p=1.html",
+    "legacyPath": "/sato?p=1",
+    "proposedPath": "/sato?p=1",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sato",
+    "listingSize": 15
+  },
+  {
+    "sourcePath": "/sato@p=2.html",
+    "legacyPath": "/sato?p=2",
+    "proposedPath": "/sato?p=2",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sato",
+    "listingSize": 1
+  },
+  {
+    "sourcePath": "/sato@p=3.html",
+    "legacyPath": "/sato?p=3",
+    "proposedPath": "/sato?p=3",
+    "evidence": "og:url",
+    "template": "pagination",
+    "title": "Sato",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/smartcook.html",
+    "legacyPath": "/smartcook",
+    "proposedPath": "/smartcook",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Smartcook",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/standa.html",
+    "legacyPath": "/standa",
+    "proposedPath": "/standa",
+    "evidence": "og:url",
+    "template": "brand",
+    "title": "Standa",
+    "listingSize": 3
+  },
+  {
+    "sourcePath": "/sua-chua.html",
+    "legacyPath": "/sua-chua",
+    "proposedPath": "/sua-chua",
+    "evidence": "og:url",
+    "template": "service",
+    "title": "Sửa chữa",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/tin-tuc.html",
+    "legacyPath": "/tin-tuc",
+    "proposedPath": "/tin-tuc",
+    "evidence": "og:url",
+    "template": "news",
+    "title": "Tin tức",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-130-lit-aqr-t160fabs.html",
+    "legacyPath": "/tu-lanh-aqua-130-lit-aqr-t160fabs",
+    "proposedPath": "/tu-lanh-aqua-130-lit-aqr-t160fabs",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua 130 lít AQR-T160FA(BS)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-50-lit-aqr-d60fabs.html",
+    "legacyPath": "/tu-lanh-aqua-50-lit-aqr-d60fabs",
+    "proposedPath": "/tu-lanh-aqua-50-lit-aqr-d60fabs",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua 50 lít AQR-D60FA(BS)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-90-lit-aqr-d100fabs.html",
+    "legacyPath": "/tu-lanh-aqua-90-lit-aqr-d100fabs",
+    "proposedPath": "/tu-lanh-aqua-90-lit-aqr-d100fabs",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua 90 lít AQR-D100FA(BS)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-189-lit-aqr-t220fafb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-189-lit-aqr-t220fafb",
+    "proposedPath": "/tu-lanh-aqua-inverter-189-lit-aqr-t220fafb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 189 lít AQR-T220FA(FB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-212-lit-aqr-t239fahb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-212-lit-aqr-t239fahb",
+    "proposedPath": "/tu-lanh-aqua-inverter-212-lit-aqr-t239fahb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 212 lít AQR-T239FA(HB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-236-lit-aqr-t260fafb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-236-lit-aqr-t260fafb",
+    "proposedPath": "/tu-lanh-aqua-inverter-236-lit-aqr-t260fafb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 236 lít AQR-T260FA(FB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-283-lit-aqr-t299fafb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-283-lit-aqr-t299fafb",
+    "proposedPath": "/tu-lanh-aqua-inverter-283-lit-aqr-t299fafb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 283 lít AQR-T299FA(FB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-347-lit-aqr-t389fawgb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-347-lit-aqr-t389fawgb",
+    "proposedPath": "/tu-lanh-aqua-inverter-347-lit-aqr-t389fawgb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 347 lít AQR-T389FA(WGB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-357-lit-aqr-t376fafb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-357-lit-aqr-t376fafb",
+    "proposedPath": "/tu-lanh-aqua-inverter-357-lit-aqr-t376fafb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 357 lít AQR-T376FA(FB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-456-lit-multi-door-aqr-igw525em-gb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-456-lit-multi-door-aqr-igw525em-gb",
+    "proposedPath": "/tu-lanh-aqua-inverter-456-lit-multi-door-aqr-igw525em-gb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 456 lít Multi Door AQR-IGW525EM (GB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-469-lit-multi-door-aqr-m536xawgb.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-469-lit-multi-door-aqr-m536xawgb",
+    "proposedPath": "/tu-lanh-aqua-inverter-469-lit-multi-door-aqr-m536xawgb",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ lạnh Aqua Inverter 469 lít Multi Door AQR-M536XA(WGB)",
+    "listingSize": 10
+  },
+  {
+    "sourcePath": "/tu-lanh-aqua-inverter-co-nhung-uu-diem-gi-trong-su-dung-hang-ngay.html",
+    "legacyPath": "/tu-lanh-aqua-inverter-co-nhung-uu-diem-gi-trong-su-dung-hang-ngay",
+    "proposedPath": "/tu-lanh-aqua-inverter-co-nhung-uu-diem-gi-trong-su-dung-hang-ngay",
+    "evidence": "og:url",
+    "template": "post",
+    "title": "Tủ lạnh Aqua Inverter có những ưu điểm gì trong sử dụng hằng ngày?",
+    "listingSize": 0
+  },
+  {
+    "sourcePath": "/tu-lanh.html",
+    "legacyPath": "/tu-lanh",
+    "proposedPath": "/tu-lanh",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Tủ lạnh",
+    "listingSize": 11
+  },
+  {
+    "sourcePath": "/tu-say-quan-ao-benny-bd2023x.html",
+    "legacyPath": "/tu-say-quan-ao-benny-bd2023x",
+    "proposedPath": "/tu-say-quan-ao-benny-bd2023x",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ sấy quần áo Benny BD2023X",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/tu-say-quan-ao-sunhouse-shd2702.html",
+    "legacyPath": "/tu-say-quan-ao-sunhouse-shd2702",
+    "proposedPath": "/tu-say-quan-ao-sunhouse-shd2702",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ sấy quần áo Sunhouse SHD2702",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/tu-say-quan-ao-sunhouse-shd2707.html",
+    "legacyPath": "/tu-say-quan-ao-sunhouse-shd2707",
+    "proposedPath": "/tu-say-quan-ao-sunhouse-shd2707",
+    "evidence": "og:url",
+    "template": "product",
+    "title": "Tủ sấy quần áo Sunhouse SHD2707",
+    "listingSize": 2
+  },
+  {
+    "sourcePath": "/tu-say-quan-ao.html",
+    "legacyPath": "/tu-say-quan-ao",
+    "proposedPath": "/tu-say-quan-ao",
+    "evidence": "og:url",
+    "template": "category",
+    "title": "Tủ sấy quần áo",
+    "listingSize": 3
+  }
+]
