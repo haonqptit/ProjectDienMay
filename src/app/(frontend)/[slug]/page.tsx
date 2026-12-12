@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Mail, MapPin, Phone, ShieldCheck, Wrench } from 'lucide-react'
+import { ChevronDown, Mail, MapPin, Phone, ShieldCheck, Wrench } from 'lucide-react'
 import { notFound } from 'next/navigation'
 import { ArticleGrid, Body, Breadcrumb, ContactLinks, Grid, JsonLd, ListingSkeleton, Photo, Price, SectionHeading, StatePanel, articleDate, discount } from '@/components/site'
 import { Gallery } from '@/components/gallery'
@@ -8,6 +8,7 @@ import { StoreDirections, StoreMap } from '@/components/store-map'
 import { Listing } from '@/components/listing'
 import { cms, findBySlug, getSite, hotlineNumbers, linkFor, mediaFile, one, publicOptions, safeHref, siteUrl, type Search } from '@/services/catalog'
 import ContactForm from '@/components/contact-form'
+import { ScrollReveals } from '@/components/scroll-reveals'
 import { cache, Suspense } from 'react'
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<Search> }
@@ -116,7 +117,7 @@ async function PolicyLinks() {
 async function ContactSection({ service }: { service: boolean }) {
   const { contact } = await getSite()
   const phone = hotlineNumbers(contact.hotline)[0]
-  return <div className="detail-grid contact-grid"><div className="contact-info">
+  return <div className="detail-grid contact-grid" data-reveal><div className="contact-info">
     <span className="state-icon">{service ? <Wrench size={26} /> : <Phone size={25} />}</span>
     <h2>{service ? 'Hỗ trợ thiết bị tại Hải Phòng' : 'Thông tin cửa hàng'}</h2>
     {service && <p>Liên hệ cửa hàng để xác nhận thiết bị, tình trạng và lịch sửa chữa.</p>}
@@ -124,7 +125,7 @@ async function ContactSection({ service }: { service: boolean }) {
       {phone && <li><Phone size={18} /><a href={'tel:' + phone.number}>{phone.label}</a></li>}
       {contact.email && <li><Mail size={18} /><a href={'mailto:' + contact.email}>{contact.email}</a></li>}</ul>
     <ContactLinks phone={contact.hotline} zalo={contact.zalo} />
-  </div><ContactForm /></div>
+  </div><ContactForm /><ScrollReveals /></div>
 }
 
 async function ProductDetail({ product }: { product: import('@/payload-types').Product }) {
@@ -147,6 +148,11 @@ async function ProductDetail({ product }: { product: import('@/payload-types').P
     width: photo.width || 500, height: photo.height || 500,
   }))
   const saving = discount(product)
+  const sections = [
+    { id: 'thong-tin-san-pham', label: 'Thông tin sản phẩm', visible: product.description },
+    { id: 'thong-so-ky-thuat', label: 'Thông số kỹ thuật', visible: product.specifications?.length },
+    { id: 'bao-hanh', label: 'Bảo hành', visible: product.warranty },
+  ].filter(section => section.visible)
   return <>
     <div className="detail-grid">
       <Gallery key={product.id} images={gallery} />
@@ -159,12 +165,19 @@ async function ProductDetail({ product }: { product: import('@/payload-types').P
         <Link href="/chinh-sach-bao-hanh" className="detail-policy text-link"><ShieldCheck size={17} /> Chính sách bảo hành</Link>
       </div>
     </div>
-    {product.description && <section className="section detail-panel"><h2>Thông tin sản phẩm</h2><Body value={product.description} /></section>}
-    {!!product.specifications?.length && <section className="section detail-panel"><h2>Thông số kỹ thuật</h2>
-      <dl className="specs">{product.specifications.map(row => <div key={row.id ?? row.label}><dt>{row.label}</dt><dd>{row.value}</dd></div>)}</dl>
+    {sections.length > 1 && <nav className="detail-jump-links" aria-label="Thông tin chi tiết sản phẩm">
+      {sections.map(section => <a key={section.id} href={'#' + section.id}>{section.label}</a>)}
+    </nav>}
+    {product.description && <section id="thong-tin-san-pham" className="section detail-panel"><h2>Thông tin sản phẩm</h2><Body value={product.description} /></section>}
+    {!!product.specifications?.length && <section id="thong-so-ky-thuat" className="section detail-panel">
+      <details className="detail-specifications" open>
+        <summary><h2>Thông số kỹ thuật</h2><ChevronDown size={20} className="disclosure-chevron" aria-hidden="true" /></summary>
+        <dl className="specs">{product.specifications.map(row => <div key={row.id ?? row.label}><dt>{row.label}</dt><dd>{row.value}</dd></div>)}</dl>
+      </details>
     </section>}
-    {product.warranty && <section className="section detail-panel"><h2>Bảo hành</h2><p>{product.warranty}</p></section>}
-    {!!linked.length && <section className="section"><SectionHeading title="Sản phẩm liên quan" /><Grid products={linked} /></section>}
+    {product.warranty && <section id="bao-hanh" className="section detail-panel"><h2>Bảo hành</h2><p>{product.warranty}</p></section>}
+    {!!linked.length && <section className="section" data-reveal><SectionHeading title="Sản phẩm liên quan" /><Grid products={linked} /></section>}
+    <ScrollReveals key={product.id} />
     {main?.url && !product.contactPrice && typeof price === 'number' && <JsonLd data={{
       '@context': 'https://schema.org', '@type': 'Product', name: product.name, image: absolute(main.url),
       sku: product.sku ?? undefined, brand: brand ? { '@type': 'Brand', name: brand.name } : undefined,

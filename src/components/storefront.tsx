@@ -1,10 +1,11 @@
 import Link from 'next/link'
-import { BookOpen, CircleHelp, Headset, House, LayoutGrid, MapPin, MessageCircle, Phone, Search, ShieldCheck, Wrench, ChevronDown } from 'lucide-react'
+import { ArrowUp, BookOpen, CircleHelp, Headset, House, LayoutGrid, MapPin, MessageCircle, Phone, Search, ShieldCheck, Wrench, ChevronDown, Share2 } from 'lucide-react'
 import { Menu, Photo } from '@/components/site'
 import { external, hotlineNumbers, linkFor, safeHref } from '@/services/catalog'
 import type { Category, ContactSetting, Footer, Header, SiteSetting } from '@/payload-types'
 import { Disclosure } from './disclosure'
 import { StoreDirections } from './store-map'
+import { StickyHeaderSentinel } from './sticky-header-sentinel'
 
 function shortName(name?: string | null) {
   const label = name?.split('|')[0].trim() || 'Điện máy'
@@ -30,11 +31,12 @@ export function StoreHeader({ site, header, contact, categories }: {
   const defaults = quickLinks.filter(link => !configured.some(row => row.path === link.path))
   const links = [...defaults.slice(0, 1), ...configured, ...defaults.slice(1)]
   return <>
-    <div className="topbar"><div className="container topbar-content">
+    <div id="top" className="topbar"><div className="container topbar-content">
       {contact.address && <span><MapPin size={14} />{contact.address}</span>}
       <div className="utility-links"><Link href="/chinh-sach"><ShieldCheck size={14} /> Chính sách hỗ trợ</Link>
         {phone && <a href={'tel:' + phone.number}><Phone size={14} />{phone.label}</a>}</div>
     </div></div>
+    <StickyHeaderSentinel />
     <header className="header">
       <div className="container header-main">
         <Link href="/" className="brand">
@@ -98,12 +100,16 @@ export function StoreFooter({ site, footer, contact, categories }: {
           <Link href="/lien-he">Liên hệ</Link>{zalo && <a href={zalo}>Zalo</a>}{facebook && <a href={facebook}>Facebook</a>}
         </div></div>
       </div>
-      <div className="container footer-bottom"><span>© {shortName(site.name)}</span><Link href="/tin-tuc">Tin tức & tư vấn</Link></div>
+      <div className="container footer-bottom"><span>© {shortName(site.name)}</span>
+        <Link href="/tin-tuc">Tin tức & tư vấn</Link><a href="#top" className="footer-back-top"><ArrowUp size={16} /> Lên đầu trang</a>
+      </div>
     </footer>
-    {(phones[0] || zalo) && <aside className="floating" aria-label="Liên hệ nhanh">
+    <aside className="floating" aria-label="Tiện ích nhanh">
       {phones[0] && <a href={'tel:' + phones[0].number} aria-label="Gọi ngay" title="Gọi ngay"><Phone size={19} /></a>}
       {zalo && <a href={zalo} aria-label="Tư vấn Zalo" title="Tư vấn Zalo"><MessageCircle size={20} /></a>}
-    </aside>}
+      {facebook && <a href={facebook} aria-label="Facebook" title="Facebook"><Share2 size={19} /></a>}
+      <a href="#top" aria-label="Lên đầu trang" title="Lên đầu trang"><ArrowUp size={19} /></a>
+    </aside>
     <nav className="mobile-nav" aria-label="Điều hướng nhanh">
       <Link href="/"><House size={20} />Trang chủ</Link><Link href="/san-pham"><LayoutGrid size={20} />Sản phẩm</Link>
       <Link href="/sua-chua"><Wrench size={20} />Sửa chữa</Link><Link href="/tin-tuc"><BookOpen size={20} />Tin tức</Link>

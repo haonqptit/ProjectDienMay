@@ -5,6 +5,7 @@ import { StoreFooter, StoreHeader } from '@/components/storefront'
 import { external, getCategories, getSite, hotlineNumbers, mediaFile, siteUrl } from '@/services/catalog'
 import '@fontsource-variable/inter/wght.css'
 import './site.css'
+import './motion.css'
 
 export const dynamic = 'force-dynamic'
 

@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ImageOff, Phone, MessageCircle, Search } from 'lucide-react'
+import { ArrowRight, ImageOff, Phone, MessageCircle, Search } from 'lucide-react'
 import type { ComponentProps, ReactNode } from 'react'
 import { LinkJSXConverter, RichText, type JSXConvertersFunction } from '@payloadcms/richtext-lexical/react'
 import type { Media, Post, Product } from '@/payload-types'
@@ -51,7 +51,7 @@ export function Grid({ products }: { products: Product[] }) {
         </div>
         <div className="product-text">
           <div className="product-brand">{brand}</div><h3>{product.name}</h3>
-          <div className="product-price"><Price product={product} /></div><span className="card-cta">Xem chi tiết</span>
+          <div className="product-price"><Price product={product} /></div><span className="card-cta">Xem chi tiết <ArrowRight size={15} aria-hidden="true" /></span>
         </div>
       </Link>
     </article>
@@ -60,7 +60,7 @@ export function Grid({ products }: { products: Product[] }) {
 }
 
 export function SectionHeading({ title, href, linkLabel }: { title: string; href?: string; linkLabel?: string }) {
-  return <div className="section-title"><h2>{title}</h2>{href && linkLabel && <Link className="text-link" href={href}>{linkLabel}</Link>}</div>
+  return <div className="section-title"><h2>{title}</h2>{href && linkLabel && <Link className="text-link" href={href}>{linkLabel} <ArrowRight size={15} aria-hidden="true" /></Link>}</div>
 }
 
 export function StatePanel({ title, children, action, icon }: { title: string; children?: ReactNode; action?: ReactNode; icon?: ReactNode }) {
@@ -89,7 +89,7 @@ export function ArticleGrid({ posts, heading: Heading = 'h3' }: { posts: Post[];
         {!mediaFile(post.image) && <ImageOff size={26} aria-hidden="true" />}</div>
       <div className="news-copy">
         {articleDate(post.publishedAt) && <time dateTime={post.publishedAt!}>{articleDate(post.publishedAt)}</time>}
-        <Heading>{post.name}</Heading><span className="text-link">Đọc bài viết</span>
+        <Heading>{post.name}</Heading><span className="text-link">Đọc bài viết <ArrowRight size={15} aria-hidden="true" /></span>
       </div>
     </Link>
   </article>)}</div>

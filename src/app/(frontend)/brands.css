@@ -1,0 +1,83 @@
+.brand-showcase-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-bottom: 18px;
+}
+
+.brand-showcase-heading p { margin-top: 6px; color: var(--muted); }
+.brand-showcase-heading .brand-motion-toggle { display: none; font-size: .84rem; }
+
+.brand-rows {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.brand-marquee {
+  --brand-width: 140px;
+  --brand-duration: 44s;
+  container-type: inline-size;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+}
+
+.brand-marquee[data-reverse] { --brand-duration: 54s; --brand-direction: reverse; }
+.brand-marquee + .brand-marquee { border-top: 1px solid var(--line); }
+.brand-track, .brand-group { display: flex; width: max-content; }
+.brand-copy { display: none; }
+
+.brand-group li {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: max(var(--brand-width), calc(100cqw / var(--brand-count)));
+  height: clamp(82px, 9vw, 108px);
+  padding: 9px;
+}
+
+.brand-group a {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  color: var(--navy);
+  text-align: center;
+  font-size: .94rem;
+  font-weight: 720;
+}
+
+.brand-group img { width: min(90%, 132px); height: 60px; object-fit: contain; }
+.brand-group a:focus-visible { outline-offset: -3px; background: var(--tint); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .brand-showcase[data-marquee-ready] .brand-motion-toggle { display: inline-flex; }
+  .brand-showcase[data-marquee-ready]:not([data-paused]) .brand-marquee:not(:has(a:focus-visible)) {
+    overflow: clip;
+    mask-image: linear-gradient(to right, transparent, black clamp(10px, 2.5vw, 36px), black calc(100% - clamp(10px, 2.5vw, 36px)), transparent);
+  }
+  .brand-showcase[data-marquee-ready]:not([data-paused]) .brand-marquee:not(:has(a:focus-visible)) .brand-copy { display: flex; }
+  .brand-showcase[data-marquee-ready]:not([data-paused]) .brand-marquee:not(:has(a:focus-visible)) .brand-track {
+    animation: brand-scroll var(--brand-duration) linear infinite var(--brand-direction, normal) var(--brand-play, paused);
+  }
+  .brand-showcase[data-on-screen] .brand-marquee { --brand-play: running; }
+  .brand-showcase[data-on-screen] .brand-marquee:is(:focus-within, :active) { --brand-play: paused; }
+  .brand-group a, .brand-group img { transition: transform var(--motion-hover) var(--motion-ease), background-color var(--motion-hover); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .brand-showcase[data-on-screen] .brand-marquee:hover { --brand-play: paused; }
+  .brand-group a:hover { background: #f5f8fc; }
+  .brand-group a:hover img { transform: scale(1.05); }
+}
+
+@media (max-width: 670px) {
+  .brand-marquee { --brand-width: 124px; }
+  .brand-group img { height: 51px; }
+}
+
+@keyframes brand-scroll { to { transform: translateX(-50%); } }

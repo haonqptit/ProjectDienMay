@@ -1,5 +1,28 @@
 # Tiến độ
 
+## Logo thương hiệu và chuyển động storefront
+
+- Khối thương hiệu lấy tên và liên kết từ Payload, ưu tiên trường `logo` và dùng ảnh dự phòng tại [public/images/brands](../public/images/brands). Đã đối chiếu 14 ảnh với liên kết gốc trên `index.html` của Wget. CMS staging có 16 thương hiệu và chưa gắn logo. JBA và Phong Lan hiển thị tên.
+- Hai hàng logo chạy ngược hướng bằng CSS transform. Hàng dừng khi rê chuột, nhận focus hoặc rời khung nhìn. Chế độ giảm chuyển động và nút tạm dừng cho phép cuộn thủ công. Các bản sao phục vụ vòng lặp được ẩn khỏi trình đọc màn hình và thứ tự Tab.
+- [motion.css](../src/app/(frontend)/motion.css) dùng chung thời lượng và easing cho điều hướng, CTA, thẻ, gallery và danh sách. IntersectionObserver kích hoạt hiệu ứng một lần ở các khối dưới màn hình. Gallery dùng dialog gốc và giữ liên kết ảnh gốc. Bộ lọc mobile dùng điều khiển HTML gốc để tránh dịch bố cục khi hydrate.
+- Lint, typecheck, production build, hai test trích xuất, test tích hợp CMS và chín test Playwright đều đạt. Ảnh của 14 tuyến ở các bề rộng 1920, 1440, 1280, 768 và 390 px nằm tại `artifacts/storefront/motion`. Kiểm thử HTTP đối chiếu 176 URL công khai và 176 alias Wget.
+- Một lượt Chromium cục bộ sau khi làm ấm server ghi nhận LCP trang chủ khoảng 0,82 giây ở 1440 px và 0,63 giây ở 390 px. CLS trang danh sách tại 390 px khoảng 0,0001. Đã mở trang Aqua từ logo trên trang chủ khi tắt JavaScript. CMS thử nghiệm chưa có bộ ảnh nhiều góc để kiểm thử đổi thumbnail với dữ liệu thật.
+- Đã build lại image Docker và chạy bản storefront mới trên staging cục bộ tại `http://127.0.0.1:3103`. Healthcheck đạt. Playwright xác nhận hai hàng logo, đủ 16 liên kết, banner mới và các trang Aqua, Liên hệ.
+
+## Hero và danh mục trang chủ
+
+- Hero trang chủ dùng ảnh lifestyle minh họa tạo bằng công cụ ImageGen tích hợp và lưu dưới dạng WebP tại [public/images/home/appliance-lifestyle.webp](../public/images/home/appliance-lifestyle.webp).
+- Bốn thẻ mặc định gồm tủ lạnh, máy giặt, điều hòa và gia dụng nổi bật. Thẻ gia dụng mở danh mục nồi cơm điện và hiển thị tên danh mục để người dùng biết đích. Khi biên tập viên chọn danh mục trong Homepage, trang lấy tối đa bốn mục theo cấu hình đó rồi bổ sung từ danh mục mặc định.
+- Ảnh thẻ ưu tiên ảnh danh mục và ảnh sản phẩm Payload. Khi thiếu cả hai, thẻ dùng biểu tượng để giữ bố cục. Ảnh hero có TV mang tính minh họa cho không gian sống.
+- Production build, lint, typecheck và cả 5 bài Playwright đã đạt. Hero cao 740 px tại bề rộng 1440 px và 680 px tại 1280 px. Ảnh chụp đủ bốn bề rộng nằm trong `artifacts/homepage`.
+
+<details>
+<summary>Prompt ảnh hero</summary>
+
+Create one original premium appliance retailer homepage hero PHOTOGRAPH, widescreen 3:2 landscape. This is the right-hand artwork for a Vietnamese electronics retailer, entirely original, no reference brand identity. A believable contemporary home atelier at morning, light gray-white seamless plaster walls, satin pale concrete floor, a hint of natural ash wood and softly lit window at the far right. Art direction soft cool daylight with subtle blue-gray shadows, restrained high-end architecture magazine photography, rich realistic details, commercial product clarity. Stage a graphite brushed-steel French-door refrigerator as the tallest anchor on the left-middle of the picture; a front-loading steel washer whose whole circular door is visible in front and to its right; a wall mounted slim white air conditioner clearly visible above; a thin unbranded television on the right wall displaying an abstract blue landscape; a compact charcoal rice cooker on the low light-oak cabinet beneath it. Each appliance recognizably distinct, beautifully proportioned, no duplicates. The group sits comfortably inside the central 77% width and height, ample margin around all appliances including the mounted air conditioner, clear floor space below for visual balance. Calm and bright edge on the left 12% so image can blend into an off-white webpage. No people, no writing or characters, no logos or brand marks, no numbers, no labels, no watermarks, no user interface, no posters. Realistic photograph, restrained palette, subtle depth versus white cutouts.
+
+</details>
+
 - Trang Liên hệ có Google Maps cho vị trí cửa hàng và nút chỉ đường. Địa chỉ ở chân trang cũng mở địa điểm này.
 
 ## Thiết kế lại storefront
@@ -26,5 +49,5 @@ Lần build Docker từng dừng vì ổ C: hết dung lượng. Đã tiếp t�
 ## Còn mở
 
 - Duyệt giá, quyền sử dụng ảnh và bài viết, bổ sung mô tả/thông số/bảo hành, xác nhận nội dung sửa chữa và chính sách đổi trả.
-- Kiểm thử hình ảnh trên trình duyệt, đo tài nguyên và Core Web Vitals tại staging. Chọn cấu hình mail trước khi bật khôi phục mật khẩu.
+- Đo tài nguyên và Core Web Vitals tại staging/VPS với tải thực tế. Chọn cấu hình mail trước khi bật khôi phục mật khẩu.
 - Chuẩn bị chuyển production theo tài liệu sau khi được ủy quyền. DNS, hosting cũ và website thật chưa được thay đổi.
