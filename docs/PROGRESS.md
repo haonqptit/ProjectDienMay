@@ -1,5 +1,11 @@
 # Tiến độ
 
+## Bản production 97a83dc
+
+- Đã build image Linux amd64 ngoài VPS và kiểm thử image với dữ liệu production qua cổng loopback trước khi cập nhật container web. Bản đang chạy tại `http://165.101.46.86/`. PostgreSQL và các container của website BBHome được đối chiếu theo ID trước và sau khi cập nhật.
+- Playwright qua địa chỉ công khai xác nhận trang chủ, hai hàng logo, 16 liên kết thương hiệu, banner mới, trang Aqua và Liên hệ. Healthcheck, tìm kiếm và sitemap đều trả HTTP 200. PostgreSQL vẫn có 109 sản phẩm và 16 thương hiệu.
+- Bản trước được giữ tại tag `dienmayhuyhoang-web:rollback-before-97a83dc`. Banner Payload ID 1 dùng media ID 116 và ảnh trước đó vẫn ở media ID 2. Gói mã nguồn và image đã xác thực được lưu trong thư mục release `/opt/dienmayhuyhoang/releases/97a83dc`.
+
 ## Logo thương hiệu và chuyển động storefront
 
 - Khối thương hiệu lấy tên và liên kết từ Payload, ưu tiên trường `logo` và dùng ảnh dự phòng tại [public/images/brands](../public/images/brands). Đã đối chiếu 14 ảnh với liên kết gốc trên `index.html` của Wget. CMS staging có 16 thương hiệu và chưa gắn logo. JBA và Phong Lan hiển thị tên.
@@ -50,4 +56,4 @@ Lần build Docker từng dừng vì ổ C: hết dung lượng. Đã tiếp t�
 
 - Duyệt giá, quyền sử dụng ảnh và bài viết, bổ sung mô tả/thông số/bảo hành, xác nhận nội dung sửa chữa và chính sách đổi trả.
 - Đo tài nguyên và Core Web Vitals tại staging/VPS với tải thực tế. Chọn cấu hình mail trước khi bật khôi phục mật khẩu.
-- Chuẩn bị chuyển production theo tài liệu sau khi được ủy quyền. DNS, hosting cũ và website thật chưa được thay đổi.
+- Kết nối tên miền và HTTPS khi có yêu cầu chuyển DNS. Bản production hiện phục vụ theo địa chỉ IP của VPS.
